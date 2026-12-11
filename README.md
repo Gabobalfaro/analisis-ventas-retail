@@ -25,3 +25,7 @@ En este repositorio se incluyen los archivos de datos, consultas SQL, modelo de 
 ## Metodología
 
 Problema → Datos → Preparación → Análisis → Visualización → Conclusiones → Recomendaciones.
+
+## Dashboard de Power BI
+
+![Dashboard de Ventas](dashboard%20ventas.png)
